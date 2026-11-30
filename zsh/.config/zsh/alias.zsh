@@ -23,9 +23,3 @@ alias tmux-sysad="tmux new -As sys-admin"
 # Tailscale
 alias taildrop-send="sudo tailscale file cp" # <files> <name-or-ip>:
 alias taildrop-get="sudo tailscale file get ."
-
-# Personal
-# alias ssh-server1="ssh name@hostname -p 22"
-# alias ssh-server2="ssh name@hostname -p 22"
-
-
