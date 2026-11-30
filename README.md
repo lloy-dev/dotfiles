@@ -34,11 +34,21 @@ Host username2.github.com
 [gpg]
 	format = ssh
 
-[includeIf "gitdir:~/Repos/path/**"]
-  path = ~/Repos/path/.gitconfig
+# [includeIf "gitdir:~/PATH/TO/DIRECTORY/**"]
+#   path = ~/PATH/TO/DIRECTORY/.gitconfig
 
-[includeIf "gitdir:~/Repos/pico-8/path/**"]
-  path = ~/Repos/pico-8/path/.gitconfig
+[includeIf "gitdir:~/Repos/github/lloy-dev/**"]
+  path = ~/.config/git/github-lloy-dev.gitconfig
+
+[includeIf "gitdir:~/Repos/gitlab/lloydev/**"]
+  path = ~/.config/git/gitlab-lloydev.gitconfig
+
+# PICO-8
+[includeIf "gitdir:~/Repos/pico-8/gitlab/lloydev/**"]
+  path = ~/.config/git/gitlab-lloydev.gitconfig
+
+[includeIf "gitdir:~/Repos/pico-8/codeberg/lloydev/**"]
+  path = ~/.config/git/codeberg-lloydev.gitconfig
 ```
 
 ## Directory .gitconfig Setup
