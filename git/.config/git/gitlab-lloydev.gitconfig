@@ -1,0 +1,4 @@
+[user]
+  name = lloydev
+  email = 37391020-lloydev@users.noreply.gitlab.com
+  signingkey = ~/.ssh/id_ed25519_lloydev_gitlab.pub
