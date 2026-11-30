@@ -1,10 +1,24 @@
-# Welcome To My DotFiles
+# My DotFiles
 
 Current setup is built on top of CachyOS' defaults. The following files are added or edited for customization.
 
-## .ssh/config
+## Setup
+
+1. Install GNU Stow.
+2. Clone repo and `cd` into it.
+3. Run the following:
+
+    ```sh
+    stow -t ~/ package
+    ```
+    > Replace `package` with the package/folder name e.g. `stow -t ~/ fastfetch`.
+
+## Manual Configurations
+
+### .ssh/config
 
 ```
+# Template
 Host github.com
   HostName github.com
   User username1
@@ -18,11 +32,32 @@ Host username2.github.com
   PreferredAuthentications publickey
   IdentityFile ~/.ssh/id_ed25519_username2_github
   IdentitiesOnly yes
+
+# Host server-hostname
+#   HostName server-hostname
+#   User username
+#   IdentityFile ~/.ssh/id_ed25519_sk_rk_something
+#   IdentitiesOnly yes
+#   AddKeysToAgent yes
+
+Host github.com
+  HostName github.com
+  User lloy-dev
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_ed25519_lloy-dev_github
+  IdentitiesOnly yes
+
+Host gitlab.com
+  HostName gitlab.com
+  User lloydev
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_ed25519_lloydev_gitlab
+  IdentitiesOnly yes
 ```
 
 > When cloning, use `git clone git@username2.github.com...` to use `username2` key.
 
-## Root .gitconfig
+### Root .gitconfig
 
 ```
 [core]
@@ -51,7 +86,7 @@ Host username2.github.com
   path = ~/.config/git/codeberg-lloydev.gitconfig
 ```
 
-## Directory .gitconfig Setup
+### Additional gitconfigs Setup
 
 Related to [.gitconfig file](./.gitconfig) gitdir.
 
@@ -62,7 +97,7 @@ Related to [.gitconfig file](./.gitconfig) gitdir.
   signingkey = ~/.ssh/id_ed25519_username_github.pub
 ```
 
-## PICO-8 Setup
+### PICO-8 Setup
 
 Download and extract
 
