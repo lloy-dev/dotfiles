@@ -13,7 +13,8 @@ Current setup is built on top of CachyOS' defaults. The following files are adde
     ```
     > Replace `package` with the package/folder name e.g. `stow -t ~/ fastfetch`.
 4. Other Requirements:
-  a. Install `tree-sitter-cli` for NeoVim Treesitter plugin.
+
+    - Install `tree-sitter-cli` for NeoVim Treesitter plugin.
 
 ## Manual Configurations
 
