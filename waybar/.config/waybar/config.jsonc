@@ -27,7 +27,7 @@
         "network",
         "pulseaudio",
         // "power-profiles-daemon",
-        // "battery",
+        "battery",
         "clock"
     ],
     // Modules configuration

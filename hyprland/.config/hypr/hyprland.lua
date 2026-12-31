@@ -22,24 +22,24 @@ hl.monitor({
     scale    = "auto",
 })
 -- RoG Zephyrus G14 Setting
--- hl.monitor({
---     output   = "eDP-1",
---     mode     = "preferred",
---     position = "auto",
---     scale    = "1",
--- })
+hl.monitor({
+    output   = "eDP-1",
+    mode     = "preferred",
+    position = "auto",
+    scale    = "1",
+})
 -- hl.monitor({
 --     output   = "DP-1",
 --     mode     = "preferred",
 --     position = "auto-left",
 --     scale    = "auto",
 -- })
-hl.monitor({
-    output   = "HDMI-A-1",
-    mode     = "1920x1080@120.00Hz",
-    position = "auto",
-    scale    = "auto",
-})
+--hl.monitor({
+--    output   = "HDMI-A-1",
+--    mode     = "1920x1080@120.00Hz",
+--    position = "auto",
+--    scale    = "auto",
+--})
 
 
 ---------------------

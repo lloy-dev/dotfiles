@@ -11,6 +11,10 @@ Current setup is built on top of CachyOS' defaults. The following files are adde
     ```sh
     stow -t ~/ package
     ```
+
+    ```sh
+    stow --no-folding -t ~/ package
+    ```
     > Replace `package` with the package/folder name e.g. `stow -t ~/ fastfetch`.
 4. Other Requirements:
 
