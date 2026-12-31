@@ -12,10 +12,13 @@ Current setup is built on top of CachyOS' defaults. The following files are adde
     stow -t ~/ package
     ```
 
-    ```sh
-    stow --no-folding -t ~/ package
-    ```
     > Replace `package` with the package/folder name e.g. `stow -t ~/ fastfetch`.
+
+    Additional options:
+      - `--no-folding` - Symlink individual files
+      - `-R` - Restow
+      - `-D` - Delete
+
 4. Other Requirements:
 
     - Install `tree-sitter-cli` for NeoVim Treesitter plugin.
