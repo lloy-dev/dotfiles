@@ -1,0 +1,15 @@
+[core]
+	editor = nvim
+[commit]
+	gpgsign = true
+[tag]
+  gpgSign = true
+[gpg]
+	format = ssh
+
+[includeIf "gitdir:~/Repos/tifa-lockhart/**"]
+  path = ~/.config/git/tifa-lockhart.gitconfig
+
+[includeIf "gitdir:~/Repos/cloud-strife/**"]
+  path = ~/.config/git/cloud-strife.gitconfig
+

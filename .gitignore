@@ -1,2 +1,2 @@
-.gitconfig
-ssh-servers.zsh
+git/*
+ssh/*

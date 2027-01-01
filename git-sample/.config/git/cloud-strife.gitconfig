@@ -1,0 +1,4 @@
+[user]
+  name = cloud
+  email = cloud@domain.tld
+  signingkey = ~/.ssh/id_ed25519_cloud_strife.pub
