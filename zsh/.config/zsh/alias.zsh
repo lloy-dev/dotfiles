@@ -8,6 +8,9 @@ alias rgb-off="openrgb -d 0 -m Off"
 # Cleanup orphaned packages
 alias cleanup="sudo pacman -Rns (pacman -Qtdq)"
 
+# NixOS
+alias nixos-rebuild-here="sudo nixos-rebuild switch --flake 'path:$(pwd)'"
+
 # Get the error messages from journalctl
 alias jctl="journalctl -p 3 -xb"
 
